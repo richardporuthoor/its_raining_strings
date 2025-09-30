@@ -9,7 +9,7 @@ void its_raining_strings() {
     while (!quit) {
         std::string name;
         std::cout << "Please enter the businesses name:";
-        std::cin >> name;
+        std::getline(std::cin, name);
         businesses.push_back(name);
 
         std::sort(businesses.begin(), businesses.end());
